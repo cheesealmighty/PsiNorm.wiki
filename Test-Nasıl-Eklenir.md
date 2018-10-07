@@ -73,4 +73,19 @@ _Lütfen öncelikle PsiNorm Klasör Organizasyonunu okuyunuz._
 
 ### Parametrelerin anlamları
 
- 1. `"testName": "",` = Test ismi. Şu şekilde olacaktır yani: `"testName": "Benton Yüz Tanıma Testi",`
+ 1. `"testName": "",` = Test ismi. 
+ Şu şekilde olacaktır yani: `"testName": "Benton Yüz Tanıma Testi",`
+
+ 2. `"paraNum": 1,` = Kaç tane soru olduğu. _Parameter number._
+ Benton Yüz Tanıma testinin "Kısa Form" ve "Uzun Form" olarak girilecek iki parametresi olduğundan, `"paraNum": 2,`
+
+ 3. `"0": "Toplam puan: ",` = Testlerin insan dilindeki karşılığı. 
+ Python'da listeler 0'dan başladığı için ilk soru 0'dan başlamak gerekmektedir. 
+
+ Yani Benton Yüz Tanıma için:
+
+    "0": "Kısa Form: ",
+    "1": "Uzun Form: ",
+olmalıdır.
+
+ 4.
