@@ -17,6 +17,6 @@ Fakat isteyenler kaynak dosya üzerinden programı çalıştırabilirler.
 
 Burada "This goes to documents and settings" olarak işaretlenmiş olan klasörü açıp, içindeki dosyayı bilgisayarınızdaki Belgelerim/Documents klasörüne koyunuz. 
 
-https://puu.sh/BH7eo/97d0c9b55d.png
+![](https://puu.sh/BH7eo/97d0c9b55d.png)
 
 İki üst klasördeki PsiNorm.py dosyası program dosyasıdır, isterseniz masaüstüne kısayol oluşturabilirsiniz.
