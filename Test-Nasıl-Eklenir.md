@@ -91,7 +91,7 @@ _Lütfen öncelikle PsiNorm Klasör Organizasyonunu okuyunuz._
     "1": "Uzun Form: ",
 olmalıdır.
 
- 4.`"paraTypeDict" : {"0": "intType"},` = Test parametrelerinin veri türü 
+ 4. `"paraTypeDict" : {"0": "intType"},` = Test parametrelerinin veri türü 
  Bu parametre yorum bazlı testler için eklendi. Eğer test içindeki bir parametre sonucu sayısal değil de yazı bazlı ise,
 `strType` şeklinde belirtmeniz gerekmektedir. 
 
@@ -102,3 +102,44 @@ olmalıdır.
 	"1": "intType"},
 
 olmalıdır.
+
+ 5. `"zScoreLegend": {"all": "more"},` = Z skoru hesaplanırken kullanılacak algoritma. 
+ Bildiğiniz üzere bir takım testlerde test puanları yükseldikçe deneğin durumu iyileşmekte, bir kısmında da kötüleşmektedir. Programa bunu anlatmak için bu parametre eklenmiştir.
+
+ Eğer tüm parametreler için test skoru yükseldikçe denek iyileşiyorsa: `"zScoreLegend": {"all": "more"},`
+ Test skoru düştükçe hasta iyileşiyor ise: `"zScoreLegend": {"all": "less"},`
+
+ Eğer test içerisindeki parametreler arasında varyasyon varsa, yani bir kısmı ters, bir kısmı düz yönde ise (SBST gibi):
+
+    "0": "Kendiliğinden geciktirilmiş hatırlama boyutu: ",
+    "1": "Tanıma boyutu: ",
+    "2": "Toplam geciktirilmiş hatırlama boyutu: ",
+    "3": "Geciktirilmiş hatırlama yanlışı boyutu: ",
+    "4": "Yanlış tanıma boyutu: ",
+    "5": "A listesi anlık bellek boyutu: ",
+    "6": "A listesi toplam öğrenme boyutu: ",
+	
+    "zScoreLegend": {
+        "0": "more",
+        "1": "more",
+        "2": "more",
+        "3": "less",
+        "4": "less",
+        "5": "more",
+        "6": "more"
+    },
+
+olması gerekmektedir. Benton Yüz Tanıma için `"zScoreLegend": {"all": "more"},` olacaktır, doğal olarak.
+
+ 6. `"testType": "zScore" / "cutOff",` = Testin türü. 
+ Benton Yüz Tanıma Z skoru üzerinden değerlendirilen bir test olduğundan, `"testType": "zScore",` olarak seçilmelidir. 
+ Örnek olarak MMSE için bu `"testType": "cutOff",` olmalıdır. 
+
+ 7. `"cutOffList": []` ve `"normList": []` = Test normlarının girileceği yer. Bir sonraki sayfada anlatılacaktır.
+ 
+ **UYARI:** Hangi test türünü seçmiş olursanız olun, bu parametrelerin tamamen silinmemiş olması önemlidir. Boş kalmasında bir sakınca yoktur. Yani:
+
+    "cutOffList": [],
+    "normList": []
+
+formatı korunmalıdır.
