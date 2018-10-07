@@ -32,11 +32,15 @@ Ardından, şu komutları sırayla giriniz.
 
 ![](https://puu.sh/BH7bT/59016ca6fa.png)
 
+---
+
 Burada "This goes to documents and settings" olarak işaretlenmiş olan klasörü açıp, içindeki dosyayı bilgisayarınızdaki Belgelerim/Documents klasörüne koyunuz. 
 
 ![](https://puu.sh/BH7eo/97d0c9b55d.png)
 
-İki üst klasördeki PsiNorm.py dosyası program dosyasıdır, isterseniz masaüstüne kısayol oluşturabilirsiniz. 
+---
+
+İki üst klasördeki PsiNorm.py dosyası program dosyasıdır, isterseniz masaüstüne kısayol oluşturabilirsiniz. Bu dosyayı çalıştırdığınız zaman programın çalışması gerekir. 
 
 ![](https://puu.sh/BH7jw/a96b49a409.png)
 
