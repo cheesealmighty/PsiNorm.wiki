@@ -14,6 +14,9 @@ _Lütfen öncelikle PsiNorm Klasör Organizasyonunu okuyunuz._
     "paraNum": 1,
 	
     "0": "Toplam puan: ",
+
+    "paraTypeDict" : {
+		"0": "intType"},
 	
 	"zScoreLegend": {"all": "more"},
 	
@@ -88,4 +91,14 @@ _Lütfen öncelikle PsiNorm Klasör Organizasyonunu okuyunuz._
     "1": "Uzun Form: ",
 olmalıdır.
 
- 4.
+ 4.`"paraTypeDict" : {"0": "intType"},` = Test parametrelerinin veri türü 
+ Bu parametre yorum bazlı testler için eklendi. Eğer test içindeki bir parametre sonucu sayısal değil de yazı bazlı ise,
+`strType` şeklinde belirtmeniz gerekmektedir. 
+
+ Fakat bizim örneğimiz için her iki parametre de sayı bazlı olduğundan:
+
+    "paraTypeDict" : {
+    "0": "intType",
+	"1": "intType"},
+
+olmalıdır.
