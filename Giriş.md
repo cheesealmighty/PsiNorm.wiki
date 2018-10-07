@@ -1,1 +1,0 @@
-PsiNorm Wiki'sine hoşgeldiniz.
