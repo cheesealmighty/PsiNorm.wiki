@@ -34,7 +34,7 @@ Ardından, şu komutları sırayla giriniz.
 
 ---
 
-Burada "This goes to documents and settings" olarak işaretlenmiş olan klasörü açıp, içindeki dosyayı bilgisayarınızdaki Belgelerim/Documents klasörüne koyunuz. 
+Burada "This goes to documents and settings" olarak işaretlenmiş olan klasörü açıp, içindeki dosyayı bilgisayarınızdaki Documents(Belgelerim) klasörüne koyunuz. 
 
 ![](https://puu.sh/BH7eo/97d0c9b55d.png)
 
