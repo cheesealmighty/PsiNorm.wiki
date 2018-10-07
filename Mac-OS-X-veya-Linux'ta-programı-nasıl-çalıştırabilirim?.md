@@ -38,8 +38,8 @@ Burada "This goes to documents and settings" olarak işaretlenmiş olan klasör�
 
 İki üst klasördeki PsiNorm.py dosyası program dosyasıdır, isterseniz masaüstüne kısayol oluşturabilirsiniz.
 
-https://puu.sh/BH7jw/a96b49a409.png
+![](https://puu.sh/BH7jw/a96b49a409.png)
 
 ---
 
-
+Windows versiyonundaki destek malesef MacOS ve Linux için sağlanamamaktadır, kullanıcılar yaptıklarından kendileri sorumludurlar. 
