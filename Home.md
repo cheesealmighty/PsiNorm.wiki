@@ -1,1 +1,1 @@
-Welcome to the PsiNorm wiki!
+PsiNorm Wikisine hoşgeldiniz.
