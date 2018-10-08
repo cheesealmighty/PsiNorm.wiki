@@ -2,6 +2,8 @@ Python bir çok platformda çalışabilen bir yazılım motorudur, fakat bir tak
 
 Fakat isteyenler kaynak dosya üzerinden programı çalıştırabilirler. 
 
+## BU YÖNTEM MAC OS X İÇİN ÇALIŞMAMAKTADIR.
+
 1. Python 3.6.6'nın indirilmesi:
  [Bu adresten](https://www.python.org/downloads/release/python-366/) kendi bilgisayarınız ile uyumlu versiyonu indirip kurunuz. İlk kurulum ekranında, en altta "Add Python 3.6.6 to PATH" kutucuğunu işaretleyiniz:
 ![](https://docs.python.org/3/_images/win_installer.png)
