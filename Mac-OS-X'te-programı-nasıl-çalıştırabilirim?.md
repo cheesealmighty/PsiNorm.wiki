@@ -23,6 +23,7 @@ Anaconda Navigator yazılımını çalıştırdığınızda, bu şekilde bir ekr
 ---
 
 Daha sonrasında öncelikle `Installed`'a tıklayıp, oradan `All`'u seçiniz.
+
 ![](https://puu.sh/BHOaR/791502c097.png)
 
 ---
@@ -30,27 +31,32 @@ Daha sonrasında öncelikle `Installed`'a tıklayıp, oradan `All`'u seçiniz.
 Daha sonra arama çubuğuna, 
  * `configobj` 
 yazıp, çıkan kutucuğa tıklayınız.
+
 ![](https://puu.sh/BHOe8/fbbbf53944.png)
 
 ---
 
  * `natsort`
 yazıp, çıkan kutucuğa tıklayınız.
+
 ![](https://puu.sh/BHOjz/2bf15a579a.png)
 
 ---
 
 Değişiklikleri kaydetmek için, sağ altta bulunan `Apply` butonuna basınız.
+
 ![](https://puu.sh/BHOkO/a1b921b190.png)
 
 ---
 
 Lütfen işlemin bitmesini bekleyiniz.
+
 ![](https://puu.sh/BHOlt/699294ca50.png)
 
 ---
 
 İşlem bittikten sonra, ekranda yeni çıkan `Apply` butonuna basınız ve işlemin bitmesini bekleyiniz.
+
 ![](https://puu.sh/BHOn6/a77de4fd72.png)
 
 ---
@@ -93,14 +99,19 @@ Bu tamamlandıktan sonra, kütüphaneleriniz kurulmuştur. `Anaconda Navigator`'
  Anaconda ile beraber gelen Spyder programını ister `Anaconda Navigator` üzerinden, ister kendi kısayolundan çalıştırınız. 
 
  Karşınıza gelen ekranda, sol üstte `File`'a tıklayıp, oradan `Open`'a tıklayınız.
+
 ![](https://puu.sh/BHOKm/5aebe90aac.png)
 
+---
 
  Açılan ekranda programı yerleştirdiğiniz klasörü bulup, oradan `PsiNorm.py`'e tıklayıp, sonra da sağ altta `Open`'a basınız.
+
 ![](https://puu.sh/BHOSe/313ab9082f.png)
 
+---
 
 Daha sonrasında ekranın üst ortasında bulunan `Run` butonuna basarak programı çalıştırabilirsiniz.
+
 ![](https://puu.sh/BHOTx/f18c0c1d79.png)
 
 
