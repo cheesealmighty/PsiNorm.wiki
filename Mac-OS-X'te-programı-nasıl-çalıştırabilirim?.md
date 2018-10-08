@@ -5,6 +5,7 @@ Fakat isteyenler kaynak dosya üzerinden programı çalıştırabilirler.
 ---
 
 1. Anaconda'nın indirilmesi
+
 Normal bir Python 3.6.6+ dağıtımı üzerinden de yürütülebilecek olmakla beraber, kullanıcılara kolaylık olması nedeniyle bilimsel bir dağıtım olan Anaconda'yı öneririz. 
 
 Bu [adresten](https://www.anaconda.com/download/#macos) indirip lütfen kurunuz.
@@ -54,6 +55,7 @@ Bu tamamlandıktan sonra, kütüphaneleriniz kurulmuştur. `Anaconda Navigator`'
 ---
 
 3. PsiNorm kaynak dosyalarının indirilmesi:
+
  Bizim [releases](https://github.com/cheesealmighty/PsiNorm/releases) sayfamızdan "Latest release" olarak işaretlenmiş dosyaya ait source dosyasını indiriniz. 
 
 ![](https://puu.sh/BH76y/cf2c120c99.png)
@@ -65,6 +67,7 @@ Bu tamamlandıktan sonra, kütüphaneleriniz kurulmuştur. `Anaconda Navigator`'
 ---
 
 4. Dosyaların kaydedileceği klasörün ayarlanması
+
  Burada "This goes to documents and settings" olarak işaretlenmiş olan klasörü açıp, içindeki dosyayı bilgisayarınızdaki Documents(Belgelerim) klasörüne koyunuz. 
 
 ![](https://puu.sh/BH7eo/97d0c9b55d.png)
@@ -77,7 +80,8 @@ Bu tamamlandıktan sonra, kütüphaneleriniz kurulmuştur. `Anaconda Navigator`'
 
 ---
 
-5. Yazılımın çalıştırılması:
+5. Yazılımın çalıştırılması
+
  Anaconda ile beraber gelen Spyder programını ister `Anaconda Navigator` üzerinden, ister kendi kısayolundan çalıştırınız. 
 
  Karşınıza gelen ekranda, sol üstte `File`'a tıklayıp, oradan `Open`'a tıklayınız.
