@@ -4,13 +4,15 @@ Fakat isteyenler kaynak dosya üzerinden programı çalıştırabilirler.
 
 ## BU YÖNTEM MAC OS X İÇİN ÇALIŞMAMAKTADIR.
 
-1. Python 3.6.6'nın indirilmesi:
+1. Python 3.6.6'nın indirilmesi
+
  [Bu adresten](https://www.python.org/downloads/release/python-366/) kendi bilgisayarınız ile uyumlu versiyonu indirip kurunuz. İlk kurulum ekranında, en altta "Add Python 3.6.6 to PATH" kutucuğunu işaretleyiniz:
 ![](https://docs.python.org/3/_images/win_installer.png)
 
 ---
 
-2. PsiNorm için gerekli Python kütüphanelerinin indirilmesi.
+2. PsiNorm için gerekli Python kütüphanelerinin indirilmesi
+
 Öncelikle, kendi işletim sisteminizin Command Prompt'unu açmanız gerekmektedir. 
 
 Ardından, şu komutları sırayla giriniz.
@@ -23,7 +25,8 @@ Ardından, şu komutları sırayla giriniz.
 
 ---
 
-3. PsiNorm kaynak dosyalarının indirilmesi:
+3. PsiNorm kaynak dosyalarının indirilmesi
+
  Bizim [releases](https://github.com/cheesealmighty/PsiNorm/releases) sayfamızdan "Latest release" olarak işaretlenmiş dosyaya ait source dosyasını indiriniz. 
 
 ![](https://puu.sh/BH76y/cf2c120c99.png)
