@@ -11,7 +11,7 @@ Fakat isteyenler kaynak dosya üzerinden programı çalıştırabilirler.
 ---
 
 2. PsiNorm için gerekli Python kütüphanelerinin indirilmesi.
-Öncelikle, kendi işletim sisteminizin Command Prompt'unu açmanız gerekmektedir. Mac OS X için "Terminal" programını çalıştırınız. Nerede olduğunu bilmiyorsanız, lütfen [buradan](https://blog.teamtreehouse.com/introduction-to-the-mac-os-x-command-line) "How to open the command line." başlığını okuyunuz. 
+Öncelikle, kendi işletim sisteminizin Command Prompt'unu açmanız gerekmektedir. 
 
 Ardından, şu komutları sırayla giriniz.
 
@@ -48,4 +48,4 @@ Burada "This goes to documents and settings" olarak işaretlenmiş olan klasör�
 
 ---
 
-Windows versiyonundaki destek malesef MacOS ve Linux için sağlanamamaktadır, kullanıcılar yaptıklarından kendileri sorumludurlar. 
+Windows versiyonundaki destek malesef Linux için sağlanamamaktadır, kullanıcılar yaptıklarından kendileri sorumludurlar. 
