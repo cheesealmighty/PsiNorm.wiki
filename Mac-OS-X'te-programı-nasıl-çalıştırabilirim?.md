@@ -20,32 +20,40 @@ Anaconda Navigator yazılımını çalıştırdığınızda, bu şekilde bir ekr
 
 ![](https://puu.sh/BHO6x/1df1083435.png)
 
+---
+
 Daha sonrasında öncelikle `Installed`'a tıklayıp, oradan `All`'u seçiniz.
 ![](https://puu.sh/BHOaR/791502c097.png)
 
+---
 
 Daha sonra arama çubuğuna, 
  * `configobj` 
 yazıp, çıkan kutucuğa tıklayınız.
 ![](https://puu.sh/BHOe8/fbbbf53944.png)
 
+---
 
  * `natsort`
 yazıp, çıkan kutucuğa tıklayınız.
 ![](https://puu.sh/BHOjz/2bf15a579a.png)
 
+---
 
 Değişiklikleri kaydetmek için, sağ altta bulunan `Apply` butonuna basınız.
 ![](https://puu.sh/BHOkO/a1b921b190.png)
 
+---
 
 Lütfen işlemin bitmesini bekleyiniz.
 ![](https://puu.sh/BHOlt/699294ca50.png)
 
+---
 
 İşlem bittikten sonra, ekranda yeni çıkan `Apply` butonuna basınız ve işlemin bitmesini bekleyiniz.
 ![](https://puu.sh/BHOn6/a77de4fd72.png)
 
+---
 
 ![](https://puu.sh/BHOr1/26c891b978.png)
 
