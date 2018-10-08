@@ -19,8 +19,6 @@ Ardından, şu komutları sırayla giriniz.
 
 `pip install openpyxl`
 
-`pip install configparser`
-
 `pip install natsort`
 
 ---
