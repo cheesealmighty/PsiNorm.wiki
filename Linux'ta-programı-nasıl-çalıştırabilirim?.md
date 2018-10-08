@@ -30,7 +30,7 @@ Ardından, şu komutları sırayla giriniz.
 
 ![](https://puu.sh/BH76y/cf2c120c99.png)
 
-İnen rar dosyasını bir yere çıkartınız. Ben burada winrar kullanıyorum. 
+İnen rar dosyasını bir yere çıkartınız. Ben burada Winrar kullanıyorum. 
 
 ![](https://puu.sh/BH7bT/59016ca6fa.png)
 
@@ -42,7 +42,13 @@ Burada "This goes to documents and settings" olarak işaretlenmiş olan klasör�
 
 ---
 
-İki üst klasördeki PsiNorm.py dosyası program dosyasıdır, isterseniz masaüstüne kısayol oluşturabilirsiniz. Bu dosyayı çalıştırdığınız zaman programın çalışması gerekir. 
+İki üst klasördeki PsiNorm.py dosyası program dosyasıdır, isterseniz masaüstüne kısayol oluşturabilirsiniz. 
+
+Programı çalıştırmadan önce, bu klasör içerisinde bulunan `ESSENTIALS.ini` dosyasını açıp, kendi `documents` klasörünüzün adresini buraya giriniz. 
+
+![](https://puu.sh/BHNLL/48e7d12eb5.png)
+
+Daha sonrasında `PsiNorm.py` dosyasını çalıştırdığınız zaman programın çalışması gerekir. 
 
 ![](https://puu.sh/BH7jw/a96b49a409.png)
 
